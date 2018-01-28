@@ -3,9 +3,9 @@ Time tracking (approx.)
 | Activity | Time spent |
 | -------- | ---------- |
 | Development | 6h |
-| Information gathering | 9h |
+| Information gathering | 12h |
 
 ***
 
 People reached (approx.)
-15
+25
